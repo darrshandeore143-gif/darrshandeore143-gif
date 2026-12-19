@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a73e8,100:00c9ff&height=190&section=header&text=Darshan%20Deore&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cloud%20%7C%20DevOps%20%7C%20SRE%20%E2%80%94%20AWS%20%26%20Linux&descAlignY=58&descSize=20" alt="Darshan Deore — Cloud, DevOps, SRE" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a73e8,100:00c9ff&height=240&section=header&text=Darshan%20Deore&fontSize=78&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Cloud%20%7C%20DevOps%20%7C%20SRE%20%E2%80%94%20AWS%20%26%20Linux&descAlignY=66&descSize=22" alt="Darshan Deore — Cloud, DevOps, SRE" width="100%"/>
 
 <a href="https://github.com/darrshandeore143-gif">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00C9FF&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=90&lines=%E2%98%81%EF%B8%8F+Running+Linux+on+AWS+%E2%80%94+EC2%2C+VPC%2C+Nginx%2C+CloudWatch;%F0%9F%94%81+Automating+with+Terraform%2C+Docker%2C+Kubernetes+%26+CI%2FCD;%F0%9F%9A%80+Building+real+projects%2C+verifying+them+live%2C+documenting+honestly" alt="Typing SVG"/>
